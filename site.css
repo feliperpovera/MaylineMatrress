@@ -576,9 +576,10 @@ figcaption { margin-top: 8px; font-size: 0.92rem; color: var(--slate-soft); }
 .scroller-nav button:hover { background: var(--tape); border-color: var(--tape); }
 
 /* Contact: quick actions and a form card */
-.contact-grid { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: clamp(28px, 5vw, 64px); align-items: center; }
+.contact-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(28px, 5vw, 64px); align-items: center; }
 .contact-intro { margin-top: 14px; color: var(--slate-soft); }
-.contact-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 24px; }
+.contact-tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin-top: 24px; }
+@media (max-width: 1020px) { .contact-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .band--slate a.contact-tile { display: flex; align-items: center; gap: 12px; min-height: 76px; padding: 12px 14px; border: 1px solid var(--rule); border-radius: 16px; background: var(--white); color: var(--slate); text-decoration: none; transition: background-color 0.15s; }
 .band--slate a.contact-tile:hover { background: var(--cover); }
 .contact-tile strong { display: block; font-weight: 600; line-height: 1.25; }
