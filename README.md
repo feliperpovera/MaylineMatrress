@@ -35,3 +35,17 @@ This version includes:
 ```bash
 npm start
 ```
+
+## Google reviews (count & rating)
+
+Hand-written HTML, no generator. Current: **39 reviews, 4.9** (Dec 2026). To update, search and replace in
+`index.html`, `es.html`, `why-maylin.html`, `custom-mattress.html`, `luxury-mattress-hialeah.html`,
+`pillow-top-mattress-hialeah.html`:
+
+```bash
+grep -rnE '[0-9]+ (reviews|reseñas)|"reviewCount"|"ratingValue": "4' --include='*.html' .
+```
+
+Covers "N reviews on Google", "N reseñas en Google", `<p class="review-count">` and the JSON-LD
+`aggregateRating` (`reviewCount`, `ratingValue`) in `index.html` and `es.html`. Do not touch "38 × 75"
+(twin mattress size).
